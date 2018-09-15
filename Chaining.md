@@ -1,5 +1,3 @@
-**[[⬆]](#TOC)**
-
 ## <a name='chaining'>Chaining</a>
 
 *Method chaining* (also known as *name parameter idiom*), is a technique for invoking consecutively method calls in object-oriented style.
