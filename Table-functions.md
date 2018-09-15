@@ -1,5 +1,9 @@
 ## <a name='table'>Table functions</a>
 
+```lua
+local M = require 'moses'
+````
+
 ### clear (t)
 
 Clears a table. All its values becomes nil. Returns the passed-in table.
